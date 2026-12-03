@@ -241,3 +241,83 @@
   .photo-credits-item { grid-template-columns: 1fr; }
   .photo-credits-item img { height: 180px; }
 }
+
+/* Photo credit (i) control. Progressive enhancement: photo-credit-info.js moves a .photo-credit[data-credit-info]
+   caption into a popover opened by an (i) button. Without JS the caption stays visible as a normal caption. */
+.credit-host { position: relative; }
+.credit-btn {
+  position: absolute;
+  right: 2px;
+  bottom: 2px;
+  z-index: 3;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  -webkit-tap-highlight-color: transparent;
+}
+.credit-btn::before {
+  content: "";
+  position: absolute;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: rgba(16, 17, 17, .86);
+  border: 1.5px solid #ffffd9;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .5);
+}
+.credit-btn span {
+  position: relative;
+  font: 700 14px/1 var(--sans, Inter, ui-sans-serif, system-ui, sans-serif);
+  color: #ffffd9;
+}
+.credit-btn:hover::before,
+.credit-btn[aria-expanded="true"]::before { background: #101111; border-color: #55d5c9; }
+.credit-btn:focus-visible { outline: none; }
+.credit-btn:focus-visible::before { outline: 3px solid #ffffd9; outline-offset: 2px; box-shadow: 0 0 0 5px #101111; }
+.credit-pop {
+  position: absolute;
+  right: 8px;
+  bottom: 50px;
+  z-index: 4;
+  box-sizing: border-box;
+  width: min(340px, calc(100% - 16px));
+  max-height: calc(100% - 62px);
+  overflow: auto;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(16, 17, 17, .97);
+  border: 1px solid rgba(57, 205, 187, .38);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, .45);
+  color: #d5e4ee;
+  font: 400 12.5px/1.45 var(--sans, Inter, ui-sans-serif, system-ui, sans-serif);
+  text-align: left;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity .15s ease, transform .15s ease, visibility 0s linear .15s;
+}
+.credit-pop.is-open { visibility: visible; opacity: 1; transform: none; transition-delay: 0s; }
+.credit-pop .photo-credit { margin: 0; padding: 0; width: auto; color: inherit; font: inherit; }
+.credit-pop .photo-credit a,
+.credit-pop .credit-pop-all { color: #ffffd9; text-decoration: underline; text-underline-offset: 2px; }
+.credit-pop .photo-credit a:hover,
+.credit-pop .photo-credit a:focus-visible,
+.credit-pop .credit-pop-all:hover,
+.credit-pop .credit-pop-all:focus-visible { color: #ffffff; }
+.credit-pop .credit-pop-all { display: block; margin-top: 6px; font-size: 12px; }
+.credit-pop a:focus-visible { outline: 2px solid #55d5c9; outline-offset: 2px; border-radius: 2px; }
+/* Index cards: image is 170px tall, so the button sits at the image's bottom-right corner */
+.credit-host--card .credit-btn { bottom: auto; top: 124px; }
+.credit-host--card .credit-pop { bottom: auto; top: 8px; max-height: 108px; }
+/* Hero: wrapper takes over the image's box so the button sits on the image corner */
+.credit-host--hero .credit-pop { max-height: min(70vh, 300px); width: min(380px, calc(100% - 16px)); }
+.credit-host--hero { width: calc(100% - 160px); max-width: 1100px; margin: 24px auto 0; }
+.v2-hero-inner .credit-host--hero .itinerary-hero-image { width: 100%; max-width: none; margin: 0 !important; }
+@media (max-width: 760px) { .credit-host--hero { width: calc(100% - 32px); } }
+@media (prefers-reduced-motion: reduce) { .credit-pop { transition: none; } }
