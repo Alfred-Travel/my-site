@@ -85,3 +85,13 @@ These are not Wikimedia Commons photographs.
 | Gold Coast | `../gold-coast-skypoint.jpg` | Experience Gold Coast, official destination site: https://experiencegoldcoast.com/ (SkyPoint Observation Deck image asset) |
 | Sunshine Coast | `../sunshine-coast-mooloolaba.webp` | Visit Sunshine Coast, official destination site: https://www.visitsunshinecoast.com/ (Mooloolaba image asset) |
 | Wellington → Wairarapa | `../wellington-wairarapa-martinborough.jpg` | WellingtonNZ, official destination site: https://www.wellingtonnz.com/ (Martinborough vineyard image asset) |
+
+## Photos in assets/landmark_images/ (not in this folder)
+
+Matched to the Commons file by comparing our copy with the Commons thumbnail at the same width (perceptual hash, 0 of 256 bits different) and read from the file page (MediaWiki API) on 4 December 2026.
+
+| File | Author | Licence | Commons file | Copy on this site |
+| --- | --- | --- | --- | --- |
+| `../angkor_wat.jpg` | Basile Morin | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | [วัดพระศรีรัตนศาสดาราม วัดพระแก้ว กรุงเทพมหานคร - Wat Phra Kaew, Temple of Emerald Buddha, Bangkok, Thailand](https://commons.wikimedia.org/wiki/File:%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A8%E0%B8%A3%E0%B8%B5%E0%B8%A3%E0%B8%B1%E0%B8%95%E0%B8%99%E0%B8%A8%E0%B8%B2%E0%B8%AA%E0%B8%94%E0%B8%B2%E0%B8%A3%E0%B8%B2%E0%B8%A1_%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%81%E0%B8%81%E0%B9%89%E0%B8%A7_%E0%B8%81%E0%B8%A3%E0%B8%B8%E0%B8%87%E0%B9%80%E0%B8%97%E0%B8%9E%E0%B8%A1%E0%B8%AB%E0%B8%B2%E0%B8%99%E0%B8%84%E0%B8%A3_-_Wat_Phra_Kaew,_Temple_of_Emerald_Buddha,_Bangkok,_Thailand.jpg) | Resized (1920x1392 from 4156x3014). |
+| `../mount_cook.jpg` | Avenue | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [Lake Wakatipu from Queenstown gondola](https://commons.wikimedia.org/wiki/File:Lake_Wakatipu_from_Queenstown_gondola.jpg) | Resized (1920x626 from 4742x1545). |
+| `../terracotta_army.jpg` | xiquinhosilva | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | [51714-Terracota-Army](https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg) | Resized (1920x1272 from 3000x1987). |
